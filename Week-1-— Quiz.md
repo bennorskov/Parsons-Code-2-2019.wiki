@@ -1,0 +1,16 @@
+This week's quiz is going to test your knowledge of some of the basic timing and animation techniques with algorithmic animation. 
+
+This quiz is tiered, meaning you will get as many points as you complete. Completion of all elements in the time allotted is difficult, but possible. 
+
+# Total Possible Points: 130
+Your grade is based on your total points possible divided by 100. If you score 70, you have 70% for this assignment. If you score 130, you'll have 130%, bumping your other scores up.
+
+* 35 points: Animate a Circle traveling from left to right and back again (Linear Oscillation)
+* 35 points: Animate a Circle traveling from left to right and back again using the sin() function (Trigonometric Oscillation)
+* 20 points: Add easing to the Linear Oscillation
+* 20 points: Time the Trigonometric Oscillation to exactly 3 seconds.
+* 20 points: Time the Linear Oscillation to exactly 3 seconds.
+
+Edit this page and put in a link to your repository below:
+
+[Ben Norskov's Quiz Example](https://github.com/bennorskov/Parsons-Code-2-2019/)
