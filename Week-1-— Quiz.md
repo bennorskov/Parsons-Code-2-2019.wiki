@@ -23,3 +23,4 @@ Your grade is based on your total points possible divided by 100. If you score 7
 * [Esther Nam]  (https://github.com/esthernam1/code2)
 * [Maya Mitrasinovic] (https://github.com/mayamitra/code2)
 * [Justina Yeung] (https://github.com/Justinayeung/Code_2)
+* [Julie Ahn] (https://github.com/ahns379/Code2)
