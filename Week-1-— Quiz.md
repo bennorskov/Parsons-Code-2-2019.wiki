@@ -11,6 +11,6 @@ Your grade is based on your total points possible divided by 100. If you score 7
 * 20 points: Time the Trigonometric Oscillation to exactly 3 seconds.
 * 20 points: Time the Linear Oscillation to exactly 3 seconds.
 
-# Edit this page and put in a link to your repository below:
+# Paste a link to your repository below:
 
-[Ben Norskov's Quiz Example](https://github.com/bennorskov/Parsons-Code-2-2019/)
+* [Ben Norskov's Quiz Example](https://github.com/bennorskov/Parsons-Code-2-2019/)
