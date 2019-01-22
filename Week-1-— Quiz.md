@@ -19,4 +19,4 @@ Your grade is based on your total points possible divided by 100. If you score 7
 * [Audrey Xu](https://github.com/audreyxu8/code2)
 * Nicole Polidore (https://github.com/nicolepolidore/Code-2)
 * [Jib Leekitwattana] (https://github.com/jib77907/Code2)
-* [Maya Mitrasinovic] (https://github.com/mayamitra/code2)
+* Mariana Chahrouri (https://github.com/Marchahr/code2)
