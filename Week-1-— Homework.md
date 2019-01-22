@@ -1,0 +1,13 @@
+# Follow the Mouse
+This homework builds on the quiz from the first day. There are 250 possible points
+
+* 80 points: Program an object that moves to your mouse over time.
+* 20 points: Have that object rotate to point to your mouse then move.
+* 30 points: Have the object only move to your mouse when you click.
+* 30 points: Have the object move over 3 seconds, no matter what the distance is
+* 20 points: Have the object ease in to your mouse position
+* 20 points: Create character art for your object
+* 30 points: Animate your character
+
+# Please post a link to your repository below:
+* [Ben Norskov Example Link](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/)
