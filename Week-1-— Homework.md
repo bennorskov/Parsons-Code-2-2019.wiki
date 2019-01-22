@@ -1,5 +1,5 @@
 # Follow the Mouse
-This homework builds on the quiz from the first day. There are 250 possible points
+This homework builds on the quiz from the first day. There are 250 possible points with 100% being 200
 
 * 80 points: Program an object that moves to your mouse over time.
 * 20 points: Have that object rotate to point to your mouse then move.
