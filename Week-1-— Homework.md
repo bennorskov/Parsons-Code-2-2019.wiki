@@ -1,6 +1,8 @@
 # Follow the Mouse
 This homework builds on the quiz from the first day. There are 250 possible points with 100% being 200
 
+![A circle following the mouse](bennorskov.com/images/example1.gif)
+
 * 80 points: Program an object that moves to your mouse over time.
 * 20 points: Have that object rotate to point to your mouse then move.
 * 30 points: Have the object only move to your mouse when you click.
