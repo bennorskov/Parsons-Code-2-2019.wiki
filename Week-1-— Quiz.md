@@ -27,4 +27,4 @@ Your grade is based on your total points possible divided by 100. If you score 7
 * [You Jin Song](https://github.com/songy696/Code2/tree/master/Quiz%201%20_01_22_2019)
 * [Jhun Lee](https://github.com/leed168/Code_2_2019)
 * [Dita Zanelli](https://github.com/ditazan/code2)
-* https://github.com/haneulbak/code2
+* [Haneul Bak (Hanul Park)](https://github.com/haneulbak/code2)
