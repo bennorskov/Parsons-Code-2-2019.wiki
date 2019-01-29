@@ -6,7 +6,7 @@ This week's homework is about building an interface to move an object on screen.
 * 5 points: A rollover state for each button (repeatable per button)
 * 5 points: Build icons for each button to represent what it does (repeatable)
 * 20 points: Make your square look like a vehicle
-* 20 points: Turn your vehicle to the direction it is traveling
+* 20 points: Face your vehicle to the direction it is traveling
 * 30 points: Add in vehicular movement (only turns like a car) (replaces cardinal directions)
 * 30 points: Add in an end state when your square/vehicle overlaps a specific part of the screen (like a finish line)
 * ?? points: Make a racing game with a track and explosions and awesome.
