@@ -20,3 +20,5 @@ This week's quiz is about controlling other stuff with a button, and moderately 
 *[Esther](https://github.com/esthernam1/code2/blob/master/Week2Quiz/Week2Quiz.pde)
 
 *[Justina](https://github.com/Justinayeung/Code_2)
+
+*[Nicole](https://github.com/nicolepolidore/Code-2/tree/master/Quiz2_Code2)
