@@ -10,4 +10,5 @@ This week's quiz is about controlling other stuff with a button, and moderately 
 
 ## Please put your links below here!
 [Ben Norskov](http://bennorskov.com)
-[Audrey](https://github.com/audreyxu8/code2/tree/master/week2/quiz2)
+[Audrey] (https://github.com/audreyxu8/code2/tree/master/week2/quiz2)
+[Costas] (https://github.com/Costascons/Code2Rep/tree/master/Quiz_2)
