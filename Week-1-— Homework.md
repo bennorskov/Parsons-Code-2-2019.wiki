@@ -18,4 +18,4 @@ This homework builds on the quiz from the first day. There are 250 possible poin
 * [Esther's HW](https://github.com/esthernam1/code2/tree/master/Week%201%20HW) 
 * [haneul bak (Hanul Park)](https://github.com/haneulbak/code2/tree/master/week1%20hw)
 * [Mariana's HW](https://github.com/Marchahr/code2/tree/master/Week1_HW)
-* [Nicole's HW] (https://github.com/nicolepolidore/Code-2/tree/master/homeWork1_Code2)
+* [Nicole's HW](https://github.com/nicolepolidore/Code-2/tree/master/homeWork1_Code2)
