@@ -12,8 +12,8 @@ This homework builds on the quiz from the first day. There are 250 possible poin
 * 30 points: Animate your character
 
 # Please post a link to your repository below:
-  [Costas HW](https://github.com/Costascons/Code2Rep/tree/master/Week_1_HW_Mouse_Movement)
-* [Ben Norskov Example Link](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Week-1-%E2%80%94%C2%A0Homework)
+  
+* [Costas HW](https://github.com/Costascons/Code2Rep/tree/master/Week_1_HW_Mouse_Movement)
 * [Justina's HW](https://github.com/Justinayeung/Code_2/tree/master/Week_1_Homework)
 * [Esther's HW](https://github.com/esthernam1/code2/tree/master/Week%201%20HW) 
 * [haneul bak (Hanul Park)](https://github.com/haneulbak/code2/tree/master/week1%20hw)
