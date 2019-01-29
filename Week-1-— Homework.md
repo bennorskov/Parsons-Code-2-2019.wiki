@@ -20,3 +20,4 @@ This homework builds on the quiz from the first day. There are 250 possible poin
 * [Mariana's HW](https://github.com/Marchahr/code2/tree/master/Week1_HW)
 * [Nicole's HW](https://github.com/nicolepolidore/Code-2/tree/master/homeWork1_Code2)
 * [Jib's HW](https://github.com/jib77907/Code2/tree/master/Week1_HW)
+* [Audrey's HW](https://github.com/audreyxu8/code2/tree/master/Week%201)
