@@ -1,5 +1,5 @@
 # Follow the Mouse
-This homework builds on the quiz from the first day. There are 250 possible points with 100% being 200
+This homework builds on the quiz from the first day. There are 230 possible points with 100% being 200
 
 ![A circle following the mouse](http://bennorskov.com/images/example1.gif)
 
