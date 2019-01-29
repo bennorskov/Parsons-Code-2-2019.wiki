@@ -11,4 +11,4 @@ This week's homework is about building an interface to move an object on screen.
 * 30 points: Add in an end state when your square/vehicle overlaps a specific part of the screen (like a finish line)
 * ?? points: Make a racing game with a track and explosions and awesome.
 ## Please post your links below by _**midnight on Monday**_
-* [Ben Norskov's Homework](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Homework-Week-2%3A-Move-a-Square/)
+* [Ben Norskov's Homework](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Week-2-—%C2%A0Homework:-Move-a-Square)
