@@ -1,0 +1,12 @@
+This week's quiz is about controlling other stuff with a button, and moderately about hit detection
+
+* 35 points: Create a circle button. When clicked, it changes the color behind it
+* 35 points: Create a square button. When clicked, it changes the color behind it
+* 20 points: Create a rollover state for each button (repeatable once)
+* 25 points: transition the color smoothly for the background
+* 10 points: Have text show up below the buttons
+* 10 points: Change the text when you click a button
+* 20 points: Have 4 distinct quotes show up. 
+
+## Please put your links below here!
+[Ben Norskov](http://bennorskov.com)
