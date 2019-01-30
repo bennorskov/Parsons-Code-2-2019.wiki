@@ -1,4 +1,8 @@
 This week's homework is about building an interface to move an object on screen.
+
+The gif below is the vehicular movement option. You do not have to do to this one.
+
+![Vehicle Example](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/vehicle.gif?raw=true)
 # Total Possible Points: 200 + ?
 
 * 30 points: Make a square move on screen
