@@ -12,6 +12,7 @@ This week's homework is about building buttons and class structures.
 * 50 points: Have different "spaces" or "screens" with separate buttons for each one (repeatable)
 * 60 points: Make a button that doesn't activate until it is dragged to a certain location
 * 20 - ?? points: Make buttons that do cool effects (repeatable)
+* 10 - ?? points: Cool Button Graphics
 
 ## Please post your links below by _**midnight on Monday**_
 * [Ben Norskov's Homework](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Week-2-—%C2%A0Homework:-Move-a-Square)
