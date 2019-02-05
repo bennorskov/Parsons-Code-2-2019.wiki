@@ -20,3 +20,4 @@ This week, I'm going to put a line in the links below on Tuesday morning when I 
 ## Please post your links below by _**midnight on Monday**_
 * [Ben Norskov's Homework](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Week-2-—%C2%A0Homework:-Move-a-Square)
 * [Justina's Homework](https://github.com/Justinayeung/Code_2/blob/master/Week_2_Homework/Week_2_Homework.pde)
+* [Jib's Homework](https://github.com/jib77907/Code2/tree/master/Week2%20HW)
