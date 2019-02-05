@@ -23,4 +23,4 @@ This week, I'm going to put a line in the links below on Tuesday morning when I 
 * [Jib's Homework](https://github.com/jib77907/Code2/tree/master/Week2%20HW)
 * [Audrey's HW](https://github.com/audreyxu8/code2/tree/master/week2)
 * [Nicole's HW](https://github.com/nicolepolidore/Code-2/tree/master/Code2_homeWork2)
-* [Costas' HW] (https://github.com/Costascons/Code2Rep/tree/master/Vehicle_Movement_HW)
+* [Costas' HW](https://github.com/Costascons/Code2Rep/tree/master/Vehicle_Movement_HW)
