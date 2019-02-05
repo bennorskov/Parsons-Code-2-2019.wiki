@@ -22,3 +22,4 @@ This quiz tests your knowledge of making a class, and lightly about code structu
 * [Alaria's Quiz](https://github.com/alariadiperna/code-2-again/tree/master/week_3_quiz/)
 * [Costa's Quiz](https://github.com/Costascons/Code2Rep/tree/master/Week_3_Quiz)
 * [Justina's Quiz](https://github.com/Justinayeung/Code_2/tree/master/Week_3_Quiz)
+* [Jib's Quiz](https://github.com/jib77907/Code2/tree/master/Quiz_03)
