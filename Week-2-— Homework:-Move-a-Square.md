@@ -27,3 +27,5 @@ This week, I'm going to put a line in the links below on Tuesday morning when I 
 * [YouJin's HW](https://github.com/songy696/Code2/tree/master/Week2/Homework/Homework_moveASquare)
 * [haneul bak's hw](https://github.com/haneulbak/code2/blob/master/week2_hw/week2_hw.pde)
 * [jhun lee's HW](https://github.com/leed168/Code_2_2019/tree/master/week2_homework)
+
+## If you haven't posted by now, I'll still give you partial credit. (8AM, Tuesday)
