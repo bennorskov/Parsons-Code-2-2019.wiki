@@ -19,4 +19,4 @@ This quiz tests your knowledge of making a class, and lightly about code structu
 * [Ben Norskov's Quiz](github.com/bennorskov/Parsons-Code-2-2019/)
 * [Audrey Quiz](https://github.com/audreyxu8/code2/tree/master/week%203/quiz3)
 * [jhun lee's Quiz](https://github.com/leed168/Code_2_2019/tree/master/week3_quiz)
-* [Alaria's Quiz] (https://github.com/alariadiperna/code-2-again/tree/master/week_3_quiz/)
+* [Alaria's Quiz](https://github.com/alariadiperna/code-2-again/tree/master/week_3_quiz/)
