@@ -1,4 +1,4 @@
-# Quiz Raindrops
+[haneul bak's quiz](https://github.com/haneulbak/code2/tree/master/week3_quiz)# Quiz Raindrops
 This quiz tests your knowledge of making a class, and lightly about code structures. 
  100 points is 100%. Extra is extra!
  * 10 Points: Make a Drop
