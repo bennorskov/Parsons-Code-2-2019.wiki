@@ -1,4 +1,4 @@
-This week's homework is about building buttons and class structures.
+This week's homework is about building buttons and class structures. I'm expecting y'all to interpret these basic ideas creatively. 
 
 This example image is the advanced option of a button that doesn't activate until it's dragged. I wouldn't start with this one!
 ![A Draggable button!](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/dragButtonExample.gif?raw=true)
@@ -15,7 +15,7 @@ This example image is the advanced option of a button that doesn't activate unti
 * 50 points: Have different "spaces" or "screens" with separate buttons for each one (repeatable)
 * 60 points: Make a button that doesn't activate until it is dragged to a certain location
 * 20 - ?? points: Make buttons that do cool effects (repeatable)
-* 10 - ?? points: Cool Button Graphics
+* 10 - ?? points (per button): Cool Button Icons
 
 ## Please post your links below by _**midnight on Monday**_
 * [Ben Norskov's Homework](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/Week-2-—%C2%A0Homework:-Move-a-Square)
