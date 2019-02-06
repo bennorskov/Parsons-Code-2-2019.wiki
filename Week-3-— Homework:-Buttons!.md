@@ -1,5 +1,8 @@
 This week's homework is about building buttons and class structures.
 
+This example image is the advanced option of a button that doesn't activate until it's dragged. I wouldn't start with this one!
+![A Draggable button!](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/dragButtonExample.gif?raw=true)
+
 # Total Possible Points: 200 + ?
 
 * 10 points: Make a circular button
