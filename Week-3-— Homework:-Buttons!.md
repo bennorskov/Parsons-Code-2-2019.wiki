@@ -13,7 +13,7 @@ This example image is the advanced option of a button that doesn't activate unti
 * 30 points: Have a button that's inactive until you press another button
 * 50 points: Have a button that launches some fireworks
 * 50 points: Have different "spaces" or "screens" with separate buttons for each one (repeatable)
-* 60 points: Make a button that doesn't activate until it is dragged to a certain location
+* 75 points: Make a button that doesn't activate until it is dragged to a certain location
 * 20 - ?? points: Make buttons that do cool effects (repeatable)
 * 10 - ?? points (per button): Cool Button Icons
 
