@@ -1,5 +1,20 @@
 So you have this repository thing, and you're not quite sure what to do with it? Don't worry! It's confusing! Let's start with some basic stuff.
 
+# Git Commands
+## You made some changes, and want to commit them
+If you navigate to the base repository of your git folder (see "cd" and "ls" below) you can see what the status is by typing:
+> git status
+
+The window may say something like:
+> # On branch master
+> # Untracked files:
+> # (use "git add <file>..." to include in what will be committed)
+> # Week 4/Quiz/
+> nothing added to commit but untracked files present (use "git add" to track)
+
+
+
+
 # Basic Command Line Stuff
 These aren't git specific, but just work in a command line to get around:
 ## cd: Change Directory. Used to navigate folders
@@ -16,6 +31,3 @@ ls gives you a list of anything in a folder. Directories are not given a file ex
 > ls
 > cutecat1.gif cutecat2.gif Dogs
 "Dogs" is another folder, you could open it by saying "cd Dogs." "cutecat1.gif" is an image. .gif is the type of file it is. Folders have no file type. 
-# Git Commands
-## You made some changes, and want to commit them
-If you nav
