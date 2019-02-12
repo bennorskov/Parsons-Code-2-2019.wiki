@@ -23,3 +23,4 @@ This example image is the advanced option of a button that doesn't activate unti
 * [alaria hw](https://github.com/alariadiperna/code-2-again/tree/master/c2_week_3_hw)
 * [jhun's HW](https://github.com/leed168/Code_2_2019/tree/master/week3_homework)
 * [nicole's hw](https://github.com/nicolepolidore/Code-2/tree/master/homeworkButtonCode2)
+* [Jib's Homework](https://github.com/jib77907/Code2/tree/master/Week3_HW)
