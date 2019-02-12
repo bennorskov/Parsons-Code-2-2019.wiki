@@ -6,13 +6,11 @@ If you navigate to the base repository of your git folder (see "cd" and "ls" bel
 > git status
 
 The window may say something like:
-> # On branch master
-> # Untracked files:
-> # (use "git add <file>..." to include in what will be committed)
-> # Week 4/Quiz/
+> On branch master
+> Untracked files:
+> (use "git add <file>..." to include in what will be committed)
+> Week 4/Quiz/
 > nothing added to commit but untracked files present (use "git add" to track)
-
-
 
 
 # Basic Command Line Stuff
