@@ -5,8 +5,10 @@ These aren't git specific, but just work in a command line to get around:
 ## cd: Change Directory. Used to navigate folders
 If you'd like to open the folder called "Code 2" you would have to type:
 > cd Code\ 2
+
 If you would like to move up one level of folders, you would type:
 > cd ..
+
 If you would like to open the "processing" folder inside your "work" directory, you would type
 > cd work/processing
 ## ls: list the contents of the current folder
