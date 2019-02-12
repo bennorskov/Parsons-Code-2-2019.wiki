@@ -6,8 +6,7 @@ If you navigate to the base repository of your git folder (see "cd" and "ls" bel
 > git status
 
 The window may say something like:
-> On branch master
-
+> On branch master \n
 > Untracked files:
 
 > (use "git add <file>..." to include in what will be committed)
