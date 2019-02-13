@@ -24,7 +24,7 @@ This example image is the advanced option of a button that doesn't activate unti
 * [jhun's HW](https://github.com/leed168/Code_2_2019/tree/master/week3_homework)
 * [nicole's hw](https://github.com/nicolepolidore/Code-2/tree/master/homeworkButtonCode2)
 * [Jib's Homework](https://github.com/jib77907/Code2/tree/master/Week3_HW)
-* [Costas's Homework](https://github.com/Costascons/Code2Rep/tree/master/Week_3_HW) [link 2](https://github.com/Costascons/Code2Rep/tree/master/Week_3_HW_double_class)
+* [Costas's Homework](https://github.com/Costascons/Code2Rep/tree/master/Week_3_HW_double_class)
 * [audrey's hw](https://github.com/audreyxu8/code2/tree/master/week%203)
 * [youjin's hw](https://github.com/songy696/Code2/tree/master/Week3/Homework)
 * [Cole's Homework](https://github.com/n1tz/Code2/tree/master/w3hw)
