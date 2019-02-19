@@ -36,3 +36,4 @@ This week's quiz tests your knowledge of STATES, classes, and timing.
 * [Audrey quz](https://github.com/audreyxu8/code2/tree/master/Week5/quiz5)
 * [Justina's Quiz](https://github.com/Justinayeung/Code_2/tree/master/Week_5_Quiz)
 * [nicole's quiz](https://github.com/nicolepolidore/Code-2/tree/master/quiz5)
+* [haneul bak's quiz](https://github.com/haneulbak/code2/tree/master/week5_quiz)
