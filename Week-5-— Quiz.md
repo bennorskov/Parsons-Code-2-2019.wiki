@@ -9,22 +9,22 @@ This week's quiz tests your knowledge of STATES, classes, and timing.
 * 10 points: Use a class to draw more than 3 squares 
  *  +5 points:with different letters
  
- Mouse Interactions: (45 points possible)
- 5 points: have a mouse rollover
- 5 points: have the mouse click on the square and change color
- 15 points: have the square change color back after a certain amount of time
- 20 points: Make the square unclickable while the color has changed
+## Mouse Interactions: (45 points possible)
+* 5 points: have a mouse rollover
+*  5 points: have the mouse click on the square and change color
+*  15 points: have the square change color back after a certain amount of time
+*  20 points: Make the square unclickable while the color has changed
  
- Keyboard Interactions: (45 points possible)
- 15 points: if you type a letter, have only that square change color
- 15 points: have the square change color back after a certain amount of time
- 15 points: If you type the same letter while the color is changed, don't do anything
+## Keyboard Interactions: (45 points possible)
+*  15 points: if you type a letter, have only that square change color
+*  15 points: have the square change color back after a certain amount of time
+*  15 points: If you type the same letter while the color is changed, don't do anything
 
-Timing UI:
- 40 points: Indicate the square is "inactive" using an animation similar to the "filling up" animation I'm using
+## Timing UI:
+* 40 points: Indicate the square is "inactive" using an animation similar to the "filling up" animation I'm using
 
-Each Additional Square with the same functionality: (each 15 total possible)
-  +5 points per square with the same functionality
-  +5 per square of different sizes
-  +5 per square with different timings
+## Each Additional Square with the same functionality: (each 15 total possible)
+*   +5 points per square with the same functionality
+*   +5 per square of different sizes
+*   +5 per square with different timings
  
