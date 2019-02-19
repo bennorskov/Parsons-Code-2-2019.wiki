@@ -1,15 +1,15 @@
 This week's homework is about creating basic states of animation for a character of your own design.
 
 # Character Design
-5 points: Steal a sprite sheet from online somewhere
-20 points: Create your own character as a stick figure
-50 points: Create your own character that looks finished
+* 5 points: Steal a sprite sheet from online somewhere
+* 20 points: Create your own character as a stick figure
+* 50 points: Create your own character that looks finished
 
 # Interaction
-25 - 50 points: Create a State of interaction for your character.
-Example: Walking animation when I press left
-Example: Click the character to have it laugh/giggle/etc...
-Example: Have the character fall asleep after no interaction for a while
+## 25 - 50 points: Create a State of interaction for your character.
+* Example: Walking animation when I press left
+* Example: Click the character to have it laugh/giggle/etc...
+* Example: Have the character fall asleep after no interaction for a while
 
 # Please post your links below before Midnight on Monday:
 * [Ben's Character](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/)
