@@ -20,7 +20,7 @@ This week's quiz tests your knowledge of STATES, classes, and timing.
 *  15 points: have the square change color back after a certain amount of time
 *  15 points: If you type the same letter while the color is changed, don't do anything
 
-## Timing UI:
+## Timing UI: 40 Points
 * 40 points: Indicate the square is "inactive" using an animation similar to the "filling up" animation I'm using
 
 ## Each Additional Square with the same functionality: (each 15 total possible)
