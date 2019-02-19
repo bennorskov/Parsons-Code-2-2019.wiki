@@ -6,6 +6,8 @@
 * [The Nature of Code](https://natureofcode.com/book/)
 * [Learning Processing](http://learningprocessing.com/resources/)
 * [Processing : a programming handbook for visual designers and artists](https://getit.library.nyu.edu/go/9468777?umlaut.institution=NS)
+* [Brian's Sister Class](https://github.com/whoisbma/Code_2_SP19)
+* [Courtney's Sister Class](https://github.com/snavc270/code2_spr2019/)
 # Thoughts that Inform this Class
 * [Duty Free Art, Hito Steyerl](https://www.versobooks.com/books/2553-duty-free-art)
 * [The Utopia of Rules, David Graeber](https://www.mhpbooks.com/books/the-utopia-of-rules/)
