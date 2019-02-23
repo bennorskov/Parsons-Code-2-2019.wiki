@@ -1,4 +1,8 @@
 This week's homework is about creating basic states of animation for a character of your own design.
+---
+Here is an example I created. I stole some art from [Spriters Resource](https://www.spriters-resource.com/playstation_2/unlimitedsaga/sheet/59358/).
+
+![Animation Example ](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/AnimationExample.gif)
 
 # Character Design
 * 5 points: Steal a sprite sheet from online somewhere
