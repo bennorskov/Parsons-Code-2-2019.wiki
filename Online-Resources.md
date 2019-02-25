@@ -14,11 +14,12 @@
 * [The Black Stack, Benjamin Bratton](https://www.e-flux.com/journal/53/59883/the-black-stack/)
 * [In the Beginning was the Command Line, Neal Stephenson (pdf)](http://faculty.georgetown.edu/irvinem/theory/Stephenson-CommandLine-1999.pdf)
 * [10 Print(pdf)](http://nickm.com/trope_tank/10_PRINT_121114.pdf)
-# Markov Chain Resources
+# Markov Chain and AI Training Resources
 * [Great Overview with Animations](http://setosa.io/ev/markov-chains/)
 * [Music made by Markov Chains](https://dadabots.bandcamp.com/album/bot-prownies)
 * [How Predictive Keyboards Work](https://lifehacker.com/how-predictive-keyboards-work-and-how-you-can-train-yo-1643795640)
 * [Benjamin, the AI who writes scripts](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/) (This one is technically a LSTM neural net, but you know...)
 * [LSTM (long short-term memory) Neural Network](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [Download and run your own LSTM!](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 
 
