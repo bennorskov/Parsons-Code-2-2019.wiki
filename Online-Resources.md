@@ -16,6 +16,7 @@
 * [10 Print(pdf)](http://nickm.com/trope_tank/10_PRINT_121114.pdf)
 # Markov Chain and AI Training Resources
 * [Great Overview with Animations](http://setosa.io/ev/markov-chains/)
+* [Great Video Tutorial in P5 about markov chains](https://www.youtube.com/watch?v=eGFJ8vugIWA)
 * [Music made by Markov Chains](https://dadabots.bandcamp.com/album/bot-prownies)
 * [How Predictive Keyboards Work](https://lifehacker.com/how-predictive-keyboards-work-and-how-you-can-train-yo-1643795640)
 * [Benjamin, the AI who writes scripts](https://arstechnica.com/gaming/2016/06/an-ai-wrote-this-movie-and-its-strangely-moving/) (This one is technically a LSTM neural net, but you know...)
