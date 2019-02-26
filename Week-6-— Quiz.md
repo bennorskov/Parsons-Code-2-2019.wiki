@@ -1,9 +1,9 @@
-Objects around a central point
+# Objects around a central point
  
- 10 Draw five objects
- 15 Around a circle
- 40 Mathematically equally spaced (can't just "eyeball it!")
- 20 Rotate those objects along that circle
- 20 Add or subtract objects dynamically by pressing keys
- 30 Color each object based on it's position on a color wheel
+* 10 Draw five objects
+* 15 Around a circle
+* 40 Mathematically equally spaced (can't just "eyeball it!")
+* 20 Rotate those objects along that circle
+* 20 Add or subtract objects dynamically by pressing keys
+* 30 Color each object based on it's position on a color wheel
  
