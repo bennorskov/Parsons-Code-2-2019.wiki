@@ -22,3 +22,4 @@ Here is an example I created. I stole some art from [Spriters Resource](https://
 * [Justina's HW](https://github.com/Justinayeung/Code_2/tree/master/Week_5_Homework)
 * [nicole's hw](https://github.com/nicolepolidore/Code-2/tree/master/week5Hw)
 * [audrey's hw](https://github.com/audreyxu8/code2/tree/master/Week5/animated_character)
+* [youjin's hw](https://github.com/songy696/Code2/tree/master/Week6)
