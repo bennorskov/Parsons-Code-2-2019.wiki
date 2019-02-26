@@ -9,4 +9,6 @@
 * 20 Add or subtract objects dynamically by pressing keys
 * 30 Color each object based on it's position on a color wheel
 * 20 Have the circle slowly "pulse"
- 
+
+
+[Alaria](https://github.com/alariadiperna/code-2-again/tree/master/quiz_6)
