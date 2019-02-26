@@ -16,4 +16,4 @@
 * [nicole's quiz](https://github.com/nicolepolidore/Code-2/tree/master/Quiz/week6Quiz)
 * [audrey](https://github.com/audreyxu8/code2/tree/master/Week6/quiz_6)
 * [YouJin's quiz](https://github.com/songy696/Code2/tree/master/Week6/Quiz_sin_cos)
-* Costa's quiz](https://github.com/Costascons/Code2Rep/tree/master/Week_6_Quiz)
+* [Costa's quiz](https://github.com/Costascons/Code2Rep/tree/master/Week_6_Quiz)
