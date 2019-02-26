@@ -15,8 +15,8 @@ Here is an example I created. I stole some art from [Spriters Resource](https://
 * Example: Click the character to have it laugh/giggle/etc...
 * Example: Have the character fall asleep after no interaction for a while
 
-# Please post your links below before Midnight on Monday:
-* [Ben's Character](https://github.com/bennorskov/Parsons-Code-2-2019/wiki/)
+# Please post your links below:
+* [Ben's Example Code Answer](https://github.com/bennorskov/Parsons-Code-2-2019/tree/master/Week%205/Homework/AnimationExample)
 * [Jib's HW](https://github.com/jib77907/Code2/tree/master/Week5_HW)
 * [Jhun's HW](https://github.com/leed168/Code_2_2019/tree/master/week5_homework)
 * [Justina's HW](https://github.com/Justinayeung/Code_2/tree/master/Week_5_Homework)
