@@ -15,3 +15,4 @@
 * [Jib](https://github.com/jib77907/Code2/tree/master/Quiz_06)
 * [nicole's quiz](https://github.com/nicolepolidore/Code-2/tree/master/Quiz/week6Quiz)
 * [audrey](https://github.com/audreyxu8/code2/tree/master/Week6/quiz_6)
+* [YouJin's quiz](https://github.com/songy696/Code2/tree/master/Week6/Quiz_sin_cos)
