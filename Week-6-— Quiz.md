@@ -12,3 +12,4 @@
 
 
 [Alaria](https://github.com/alariadiperna/code-2-again/tree/master/quiz_6)
+* [Jib](https://github.com/jib77907/Code2/tree/master/Quiz_06)
