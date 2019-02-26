@@ -8,4 +8,5 @@
 * 20 Rotate those objects along that circle
 * 20 Add or subtract objects dynamically by pressing keys
 * 30 Color each object based on it's position on a color wheel
+* 20 Have the circle slowly "pulse"
  
