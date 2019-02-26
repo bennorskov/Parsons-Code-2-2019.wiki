@@ -1,4 +1,6 @@
 # Objects around a central point
+
+![I'm using '=' or '-' to add or remove extra circles](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/wk6_Quiz.gif)
  
 * 10 Draw five objects
 * 15 Around a circle
