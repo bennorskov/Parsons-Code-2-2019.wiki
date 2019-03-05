@@ -22,3 +22,4 @@ __or__
 * [Jib's Quiz](https://github.com/jib77907/Code2/tree/master/Quiz_07)
 * [Costa's Quizz](https://github.com/Costascons/Code2Rep/tree/master/Week_7_Quiz)
 * [YouJin's Quiz](https://github.com/songy696/Code2/tree/master/Week7/Quiz_bouncingBall)
+* [nicole's quiz](https://github.com/nicolepolidore/Code-2/tree/master/Quiz/week7quiz)
