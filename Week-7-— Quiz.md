@@ -9,7 +9,7 @@
 * 30 points: "Throw" the circle by moving and releasing your mouse quickly
 
 __or__
-* 20 points: randomly throw the circle in a direction
+* 20 points: randomly throw the circle in a direction after grabbing it with your mouse
 
 ## Please post your links below:
 * [Ben's Quiz]()
