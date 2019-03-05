@@ -15,3 +15,4 @@ __or__
 ## Please post your links below:
 * [Ben's Quiz]()
 * [etc](etc...)
+* [Alaria] (https://github.com/alariadiperna/code-2-again/blob/master/code%202/quiz_wk_7/quiz_wk_7.pde)
