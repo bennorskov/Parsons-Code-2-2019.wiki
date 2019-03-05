@@ -20,3 +20,4 @@ __or__
 * [Jhun's Quiz](https://github.com/leed168/Code_2_2019/tree/master/week7_quiz)
 * [Justina's Quiz](https://github.com/Justinayeung/Code_2/tree/master/Week_7_Quiz)
 * [Jib's Quiz](https://github.com/jib77907/Code2/tree/master/Quiz_07)
+* [Costa's Quizz](https://github.com/Costascons/Code2Rep/tree/master/Week_7_Quiz)
