@@ -7,6 +7,7 @@
 * 20 points: Reduce the circle's velocity when it hits the screen edges
 * 20 points: Catch & Release the circle with your mouse
 * 30 points: "Throw" the circle by moving and releasing your mouse quickly
+
 __or__
 * 20 points: randomly throw the circle in a direction
 
