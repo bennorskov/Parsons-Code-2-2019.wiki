@@ -14,5 +14,5 @@ __or__
 
 ## Please post your links below:
 * [Ben's Quiz]()
-* [etc](etc...)
+* [Cole's Quizeroni](https://github.com/n1tz/Code2/blob/master/W7Q/W7Q.pde)
 * [Alaria](https://github.com/alariadiperna/code-2-again/blob/master/code%202/quiz_wk_7/quiz_wk_7.pde)
