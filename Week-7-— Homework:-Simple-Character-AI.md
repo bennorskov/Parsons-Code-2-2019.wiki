@@ -1,0 +1,6 @@
+# Create an Artificial Intelligence for your Character
+## Option 1
+Using the animated sprite character from week 5 (or a different animation), create an algorithm using a Markov Set to have it move itself around the screen. [Here is an example of a Markov Set we did in class.](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Week%207/behaviorPredictor/behaviorPredictor.pde)
+
+## Option 2 (or an add on to above)
+Create a chat bot for your character, training it to respond to simple text typed in by the user.
