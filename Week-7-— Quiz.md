@@ -3,7 +3,7 @@
 * 10 points: Have a circle move on screen
 * 10 points: Use better colors than Ben
 * 25 points: have the circle bounce off the bottom and sides of the screen
-* 10 points: have the bounce on the edge of the circle
+* 10 points: have the bounce on the edge of the circle (instead of the center)
 * 25 points: Simulate Gravity on the circle
 * 20 points: Reduce the circle's velocity when it hits the screen edges
 * 20 points: Catch & Release the circle with your mouse
