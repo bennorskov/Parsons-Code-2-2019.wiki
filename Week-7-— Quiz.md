@@ -13,7 +13,7 @@ __or__
 * 20 points: randomly throw the circle in a direction after grabbing it with your mouse
 
 ## Please post your links below:
-* [Ben's Quiz]()
+* [Ben's Quiz Solution](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Week%207/ballCatch/ballCatch.pde)
 * [Cole's Quizeroni](https://github.com/n1tz/Code2/blob/master/W7Q/W7Q.pde)
 * [Alaria](https://github.com/alariadiperna/code-2-again/blob/master/code%202/quiz_wk_7/quiz_wk_7.pde)
 * [Audrey Quiz](https://github.com/audreyxu8/code2/tree/master/Week%207/quiz7) 
