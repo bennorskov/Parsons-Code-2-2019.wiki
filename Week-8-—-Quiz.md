@@ -1,4 +1,5 @@
 ## Create a bar graph and a circle that moves along it
+Use the starting values found in [this sketch](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Week%208/QuizStart/QuizStart.pde)
 * 5 points: Draw a rectangle
 * 25 points: for each normalized value
 * 30 points: sized larger for larger values, and smaller for smaller ones
