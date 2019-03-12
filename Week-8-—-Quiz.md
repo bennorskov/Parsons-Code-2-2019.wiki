@@ -3,8 +3,8 @@ Use the starting values found in [this sketch](https://github.com/bennorskov/Par
 ![](https://github.com/bennorskov/Parsons-Code-2-2019/blob/master/Images/week8_quiz.gif?raw=true)
 
 * 5 points: Draw a rectangle
-* 25 points: for each normalized value
-* 30 points: sized larger for larger values, and smaller for smaller ones
+* 25 points: ...for each normalized value
+* 30 points: ...sized larger for larger values, and smaller for smaller ones
 * 25 points: No matter what the size of sketch, always fill the screen
 * 10 points: Move a circle across the screen
 * 35 points: Move a circle along the top of the rectangles you've drawn. 
