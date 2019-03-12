@@ -4,3 +4,5 @@ Using the animated sprite character from week 5 (or a different animation), crea
 
 ## Option 2 (or an add on to above)
 Create a chat bot for your character, training it to respond to simple text typed in by the user.
+
+*[Audrey?](https://github.com/audreyxu8/code2/tree/master/Week%207/markovCharacter)
