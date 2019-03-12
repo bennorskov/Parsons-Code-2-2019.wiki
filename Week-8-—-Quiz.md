@@ -1,0 +1,14 @@
+## Create a bar graph and a circle that moves along it
+5 points: Draw a rectangle
+25 points: for each normalized value
+30 points: sized larger for larger values, and smaller for smaller ones
+25 points: No matter what the size of sketch, always fill the screen
+10 points: Move a circle across the screen
+35 points: Move a circle along the top of the rectangles you've drawn. 
+15 points: When the circle gets to the end of a line, start over at the beginning
+5 points: Use better colors than ben
+10 points: generate your own values using random()
+20 points: generate your own values using noise()
+
+## Please post your links below
+* [Ben's Quiz](aindp)
