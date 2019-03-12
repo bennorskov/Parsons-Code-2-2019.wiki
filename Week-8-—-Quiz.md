@@ -20,3 +20,4 @@ Use the starting values found in [this sketch](https://github.com/bennorskov/Par
 * [Jhun's Quiz](https://github.com/leed168/Code_2_2019/tree/master/week8_quiz)
 * [Justina's Quiz](https://github.com/Justinayeung/Code_2/tree/master/Week_8_Quiz)
 * [nicole's quiz](https://github.com/nicolepolidore/Code-2/tree/master/Quiz/wek8Quiz)
+* [Jib's Quiz](https://github.com/jib77907/Code2/tree/master/Quiz_08)
