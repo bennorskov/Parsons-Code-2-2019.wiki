@@ -12,6 +12,8 @@ Use the starting values found in [this sketch](https://github.com/bennorskov/Par
 * 5 points: Use better colors than ben
 * 10 points: generate your own values using random()
 * 20 points: generate your own values using noise()
+* 20 points: Color each bar differently
+* 10 points: ...based on the bar's height
 
 ## Please post your links below
 * [Ben's Quiz](aindp)
