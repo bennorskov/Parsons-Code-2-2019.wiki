@@ -5,4 +5,8 @@ Using the animated sprite character from week 5 (or a different animation), crea
 ## Option 2 (or an add on to above)
 Create a chat bot for your character, training it to respond to simple text typed in by the user.
 
-*[Audrey?](https://github.com/audreyxu8/code2/tree/master/Week%207/markovCharacter)
+This is due on Monday, March 25 by midnight. (I'll be grading it Tuesday morning)
+
+## Please post a link to your Homework Below:
+* [Ben's Example](https://github.com/bennorskov/Parsons-Code-2-2019/tree/master/Week%208/MarkovAIExample)
+* [Audrey](https://github.com/audreyxu8/code2/tree/master/Week%207/markovCharacter)
