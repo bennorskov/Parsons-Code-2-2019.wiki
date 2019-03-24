@@ -11,3 +11,4 @@ This is due on Monday, March 25 by midnight. (I'll be grading it Tuesday morning
 * [Ben's Example](https://github.com/bennorskov/Parsons-Code-2-2019/tree/master/Week%208/MarkovAIExample)
 * [Audrey](https://github.com/audreyxu8/code2/tree/master/Week%207/markovCharacter)
 * [Jhun](https://github.com/leed168/Code_2_2019/tree/master/simpleCharacterAI)
+* [nicole's hw](https://github.com/nicolepolidore/Code-2/tree/master/Homework/week7HW)
