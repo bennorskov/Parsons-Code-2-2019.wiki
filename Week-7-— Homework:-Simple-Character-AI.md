@@ -13,3 +13,4 @@ This is due on Monday, March 25 by midnight. (I'll be grading it Tuesday morning
 * [Jhun](https://github.com/leed168/Code_2_2019/tree/master/simpleCharacterAI)
 * [nicole's hw](https://github.com/nicolepolidore/Code-2/tree/master/Homework/week7HW)
 * [YouJin's hw](https://github.com/songy696/Code2/tree/master/Week7/HW_week7)
+* [Jib's HW](https://github.com/jib77907/Code2/tree/master/Week7_AI)
