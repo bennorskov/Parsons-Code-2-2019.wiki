@@ -1,0 +1,28 @@
+# Data Interpretation
+This project is about taking a data set and creating a new interpretation of that data. This is not a data visualization as the focus is not on clarity, but on expression. What does your group want to say about the data you chose to work with?
+
+## Interpret Data Creatively!
+* Some quick guidelines for what is expected from this project:
+* Your only allowed to use a graph if your data isn’t usually displayed that way
+* If you’re using map data, don’t put it on a map
+* Attempt to display time non-linearly
+* Music data that looks like an audio file is disallowed 
+
+## Types of Data:
+* CSV, Json, XML etc…
+* A Photograph
+* An audio file
+* A movie file
+* [any other file on your computer]
+
+## Places to get traditional datasets in CSV (or similar) format:
+* https://opendata.cityofnewyork.us
+* http://web.mta.info/developers/turnstile.html
+* https://www.federalreserve.gov/datadownload/
+* https://data.worldbank.org
+* http://data.un.org
+* https://data.cdc.gov/browse
+* https://data.world/datasets/migration
+
+# Place your Group repository below:
+* [Ben, Bonnie, and Bergita's group](github.com/bennorskov)
