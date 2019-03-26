@@ -53,6 +53,14 @@ And the computer will say something like:
 # How to Git Together
 When working on your own repo, it's easy to not mess it up. When working with others, it's more difficult as you have to account for other people's work as well. 
 
+## tl:dr of below:
+1. Pull
+2. Open files, do work, save
+3. Add and Commit
+4. Pull again (just in case)
+  * If a Merge happens, Commit and push
+5. Push
+
 ## Before You Open Processing:
 Pull other changes by navigating to your repository folder and typing `git pull`
 ## Do Work
