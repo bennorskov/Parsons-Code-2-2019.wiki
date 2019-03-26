@@ -38,16 +38,14 @@ Add your changes to the online repository by typing:
 
 And the computer will say something like:
 
-` Counting objects: 14, done. 
-
- Delta compression using up to 8 threads.
- Compressing objects: 100% (6/6), done.
- Writing objects: 100% (8/8), 751 bytes, done.
- Total 8 (delta 1), reused 0 (delta 0)
- remote: Resolving deltas: 100% (1/1), done.
- To https://github.com/name/code2.git
-   841bc24..16a587f  master -> master
-`
+`Counting objects: 14, done. `
+ `Delta compression using up to 8 threads.`
+ `Compressing objects: 100% (6/6), done.`
+ `Writing objects: 100% (8/8), 751 bytes, done.`
+ `Total 8 (delta 1), reused 0 (delta 0)`
+ `remote: Resolving deltas: 100% (1/1), done.`
+ `To https://github.com/name/code2.git`
+   `841bc24..16a587f  master -> master`
 
 # Basic Command Line Stuff
 These aren't git specific, but just work in a command line to get around:
