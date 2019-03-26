@@ -3,10 +3,10 @@ So you have this repository thing, and you're not quite sure what to do with it?
 # Git Commands
 ## tl:dr of below:
 1. **git status** Where am I and what am I doing?
-2. _git pull_ Download changes from a server
-3. _git add -A_ Stage all changes to be committed
-4. _git commit -m "a commit message"_ Commit your changes
-5. _git push_ Put your changes on the server
+2. **git pull** Download changes from a server
+3. **git add -A** Stage all changes to be committed
+4. **git commit -m "a commit message"** Commit your changes
+5. **git push** Put your changes on the server
 ## You made some changes, and want to commit them
 If you navigate to the base repository of your git folder (see "cd" and "ls" below) you can see what the status is by typing:
 > git status
