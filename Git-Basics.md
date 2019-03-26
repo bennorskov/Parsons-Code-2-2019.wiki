@@ -6,15 +6,26 @@ If you navigate to the base repository of your git folder (see "cd" and "ls" bel
 > git status
 
 The window may say something like:
-> On branch master \n
+> On branch master 
+>
 > Untracked files:
+>
 > (use "git add <file>..." to include in what will be committed)
+>
 > Week 4/Quiz/
+>
 > nothing added to commit but untracked files present (use "git add" to track)
 
 Add your files by typing:
->git add -A
+> git add -A
 
+After adding your files, commit them by typing:
+> git commit -m "A message about this commit"
+
+And the computer will spit out a message about how many changes you made:
+> [master 2b8f848] A message about this commit
+>
+> 1 file changed, 1 insertion(+)
 
 # Basic Command Line Stuff
 These aren't git specific, but just work in a command line to get around:
