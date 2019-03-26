@@ -8,12 +8,12 @@ If you navigate to the base repository of your git folder (see "cd" and "ls" bel
 The window may say something like:
 > On branch master \n
 > Untracked files:
-
 > (use "git add <file>..." to include in what will be committed)
-
 > Week 4/Quiz/
-
 > nothing added to commit but untracked files present (use "git add" to track)
+
+Add your files by typing:
+>git add -A
 
 
 # Basic Command Line Stuff
