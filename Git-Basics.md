@@ -9,32 +9,27 @@ So you have this repository thing, and you're not quite sure what to do with it?
 5. **git push** Put your changes on the server
 ## You made some changes, and want to commit them
 If you navigate to the base repository of your git folder (see "cd" and "ls" below) you can see what the status is by typing:
-> git status
+    git status
 
 The window may say something like:
-> On branch master 
->
-> Untracked files:
->
-> (use "git add <file>..." to include in what will be committed)
->
-> Week 4/Quiz/
->
-> nothing added to commit but untracked files present (use "git add" to track)
+    On branch master 
+    Untracked files:
+    (use "git add <file>..." to include in what will be committed)
+    Week 4/Quiz/
+    nothing added to commit but untracked files present (use "git add" to track)
 
 Add your files by typing:
-> git add -A
+    git add -A
 
 After adding your files, commit them by typing:
-> git commit -m "A message about this commit"
+    git commit -m "A message about this commit"
 
 And the computer will spit out a message about how many changes you made:
-> [master 2b8f848] A message about this commit
->
-> 1 file changed, 1 insertion(+)
+    [master 2b8f848] A message about this commit
+      1 file changed, 1 insertion(+)
 
 Add your changes to the online repository by typing:
-> git push
+    git push
 
 And the computer will say something like:
 
@@ -51,15 +46,15 @@ And the computer will say something like:
 These aren't git specific, but just work in a command line to get around:
 ## cd: Change Directory. Used to navigate folders
 If you'd like to open the folder called "Code 2" you would have to type:
-> cd Code\ 2
+    cd Code\ 2
 
 If you would like to move up one level of folders, you would type:
-> cd ..
+    cd ..
 
 If you would like to open the "processing" folder inside your "work" directory, you would type
-> cd work/processing
+    cd work/processing
 ## ls: list the contents of the current folder
 ls gives you a list of anything in a folder. Directories are not given a file extension, but everything else is. If you're looking at a folder of images, it would probably look something like:
-> ls
-> cutecat1.gif cutecat2.gif Dogs
+    ls
+      cutecat1.gif cutecat2.gif Dogs
 "Dogs" is another folder, you could open it by saying "cd Dogs." "cutecat1.gif" is an image. .gif is the type of file it is. Folders have no file type. 
