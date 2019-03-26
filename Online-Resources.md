@@ -2,6 +2,7 @@
 * [Online Tutorial for Git](https://learngitbranching.js.org)
 * [Courtney's Git Walkthrough](https://github.com/snavc270/code2_spr2019/tree/master/WEEK1)
 # Processing Resources
+* [DT Study!](http://bit.ly/DTSTUDY)
 * [Processing Homepage](https://processing.org/reference/)
 * [The Nature of Code](https://natureofcode.com/book/)
 * [Learning Processing](http://learningprocessing.com/resources/)
