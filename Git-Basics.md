@@ -76,7 +76,7 @@ Someone else might have made changes while you were working. Pull theirs down fi
 ## Merge (usually happens automatically)
 If the merge didn't happen automatically, git will tell you which files have been changed. Look for the `<<<<<<` and `=========` to see what changes you have to commit
 
-Edit that file, save it, then recommit it. `git add -A` then `git commit -m "post merge message`
+Edit that file, save it, then recommit it. `git add -A` then `git commit -m "post merge message" `
 
 ## Push!
 After pulling someone else's code, committing any merges, then you want to add your changes to the server again. Type `git push` and it should upload your changes for your teammates. 
