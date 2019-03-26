@@ -2,7 +2,7 @@ So you have this repository thing, and you're not quite sure what to do with it?
 
 # Git Commands
 ## tl:dr of below:
-1. _git status_ Where am I and what am I doing?
+1. *_git status_* Where am I and what am I doing?
 2. _git pull_ Download changes from a server
 3. _git add -A_ Stage all changes to be committed
 4. _git commit -m "a commit message"_ Commit your changes
