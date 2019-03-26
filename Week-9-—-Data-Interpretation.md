@@ -33,3 +33,4 @@ Some quick guidelines for what is expected from this project:
 # Place your Group repository below:
 * [Ben, Bonnie, and Bergita's group]()
 * [Jhun, Youjin, Justina's group](https://github.com/Justinayeung/Code2_GroupProject)
+* [Nicole, Cole, Audrey's group](https://github.com/audreyxu8/groupProject)
