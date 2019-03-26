@@ -7,6 +7,8 @@ So you have this repository thing, and you're not quite sure what to do with it?
 3. **git add -A** Stage all changes to be committed
 4. **git commit -m "a commit message"** Commit your changes
 5. **git push** Put your changes on the server
+
+You can get the git documentation for every command by typing `git --help` or `git add --help`. Exit the documentation by typing control + z.
 ## You made some changes, and want to commit them
 If you navigate to the base repository of your git folder (see "cd" and "ls" below) you can see what the status is by typing:
 
@@ -47,6 +49,29 @@ And the computer will say something like:
     remote: Resolving deltas: 100% (1/1), done.
     To https://github.com/name/code2.git
       841bc24..16a587f  master -> master
+
+# How to Git Together
+When working on your own repo, it's easy to not mess it up. When working with others, it's more difficult as you have to account for other people's work as well. 
+
+## Before You Open Processing:
+Pull other changes by navigating to your repository folder and typing `git pull`
+## Do Work
+Make Changes and Save your file
+
+## Commit your Changes Locally
+    git add -A
+    git commit -m "A message about what changes you made"
+
+## Pull Down Any Other Changes
+Someone else might have made changes while you were working. Pull theirs down first before recommitting by typing `git pull`
+
+## Merge (usually happens automatically)
+If the merge didn't happen automatically, git will tell you which files have been changed. Look for the `<<<<<<` and `=========` to see what changes you have to commit
+
+Edit that file, save it, then recommit it. `git add -A` then `git commit -m "post merge message`
+
+## Push!
+After pulling someone else's code, committing any merges, then you want to add your changes to the server again. Type `git push` and it should upload your changes for your teammates. 
 
 # Basic Command Line Stuff
 These aren't git specific, but just work in a command line to get around:
