@@ -24,5 +24,10 @@ This project is about taking a data set and creating a new interpretation of tha
 * https://data.cdc.gov/browse
 * https://data.world/datasets/migration
 
+## Examples:
+* http://yoha.co.uk/lungs
+* http://sites.bxmc.poly.edu/~lukedubois/projects/index.html?id=gun
+* _more as we find them_
+
 # Place your Group repository below:
 * [Ben, Bonnie, and Bergita's group]()
