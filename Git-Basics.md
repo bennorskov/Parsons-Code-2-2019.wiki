@@ -37,7 +37,9 @@ Add your changes to the online repository by typing:
 > git push
 
 And the computer will say something like:
+
 ` Counting objects: 14, done. 
+
  Delta compression using up to 8 threads.
  Compressing objects: 100% (6/6), done.
  Writing objects: 100% (8/8), 751 bytes, done.
