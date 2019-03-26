@@ -2,7 +2,7 @@
 This project is about taking a data set and creating a new interpretation of that data. This is not a data visualization as the focus is not on clarity, but on expression. What does your group want to say about the data you chose to work with?
 
 ## Interpret Data Creatively!
-* Some quick guidelines for what is expected from this project:
+Some quick guidelines for what is expected from this project:
 * Your only allowed to use a graph if your data isn’t usually displayed that way
 * If you’re using map data, don’t put it on a map
 * Attempt to display time non-linearly
@@ -27,6 +27,7 @@ This project is about taking a data set and creating a new interpretation of tha
 ## Examples:
 * http://yoha.co.uk/lungs
 * http://sites.bxmc.poly.edu/~lukedubois/projects/index.html?id=gun
+* https://www.bloomberg.com/graphics/2017-fast-and-furious/
 * _more as we find them_
 
 # Place your Group repository below:
