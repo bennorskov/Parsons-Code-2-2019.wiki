@@ -28,6 +28,8 @@ Some quick guidelines for what is expected from this project:
 * http://yoha.co.uk/lungs
 * http://sites.bxmc.poly.edu/~lukedubois/projects/index.html?id=gun
 * https://www.bloomberg.com/graphics/2017-fast-and-furious/
+* http://1033objects.com
+* http://lifewinning.com/projects/star-charts-five-eyes/
 * _more as we find them_
 
 # Place your Group repository below:
