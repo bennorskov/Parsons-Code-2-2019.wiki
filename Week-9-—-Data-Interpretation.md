@@ -36,6 +36,8 @@ Some quick guidelines for what is expected from this project:
 * _more as we find them_
 
 # Place your Group repository below:
+## Due Date: April 23 by upload to your repo
+I'll be checking your repository every week to make sure you're making progress. 
 * [Jhun, Youjin, Justina's group](https://github.com/Justinayeung/Code2_GroupProject)
 * [Nicole, Cole, Audrey's group](https://github.com/audreyxu8/groupProject)
 * [Jib, Costas group](https://github.com/Costascons/Code2-Midterm-Project)(https://docs.google.com/document/d/1HUGRcOcSwUf1o5l5m8McAxVAHG92pTJ2h9Li9WREPNQ/edit)
