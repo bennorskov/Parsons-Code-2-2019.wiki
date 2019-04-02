@@ -39,3 +39,4 @@ Some quick guidelines for what is expected from this project:
 * [Nicole, Cole, Audrey's group](https://github.com/audreyxu8/groupProject)
 * [Jib, Costas group](https://github.com/Costascons/Code2-Midterm-Project)
 * [haneul's solo group](https://github.com/haneulbak/haneul-s-solo-group)
+* [alaria solo](https://github.com/alariadiperna/code-2-again/blob/master/alaria_solo)
