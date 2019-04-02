@@ -32,6 +32,7 @@ Some quick guidelines for what is expected from this project:
 * http://lifewinning.com/projects/star-charts-five-eyes/
 * https://streetmix.net/
 * http://www.placesiveneverbeen.com/details/liberator-vases
+* https://thispersondoesnotexist.com
 * _more as we find them_
 
 # Place your Group repository below:
