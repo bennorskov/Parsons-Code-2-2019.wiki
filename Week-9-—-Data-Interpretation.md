@@ -40,6 +40,6 @@ Some quick guidelines for what is expected from this project:
 I'll be checking your repository every week to make sure you're making progress. 
 * [Jhun, Youjin, Justina's group](https://github.com/Justinayeung/Code2_GroupProject)
 * [Nicole, Cole, Audrey's group](https://github.com/audreyxu8/groupProject)
-* [Jib, Costas group](https://github.com/Costascons/Code2-Midterm-Project)(https://docs.google.com/document/d/1HUGRcOcSwUf1o5l5m8McAxVAHG92pTJ2h9Li9WREPNQ/edit)
+* [Jib, Costas group](https://github.com/Costascons/Code2-Midterm-Project)
 * [haneul's solo group](https://github.com/haneulbak/haneul-s-solo-group)
 * [alaria solo](https://github.com/alariadiperna/code-2-again/blob/master/alaria_solo)
