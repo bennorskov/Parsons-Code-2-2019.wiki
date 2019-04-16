@@ -3,6 +3,7 @@
 * [Courtney's Git Walkthrough](https://github.com/snavc270/code2_spr2019/tree/master/WEEK1)
 # Processing Resources
 * [DT Study!](http://bit.ly/DTSTUDY)
+* [DT Study Repository!](https://github.com/redmoe/DT-Study-Code-2)
 * [Processing Homepage](https://processing.org/reference/)
 * [The Nature of Code](https://natureofcode.com/book/)
 * [Learning Processing](http://learningprocessing.com/resources/)
