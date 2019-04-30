@@ -31,4 +31,5 @@
 * [Easing Functions Cheat Sheet](https://easings.net/en)
 * [Java Code Repo for Easing](https://github.com/jesusgollonet/processing-penner-easing/tree/master/src)
 * [Above from this Site (Penner Equations)](http://robertpenner.com/easing/)
+* [Rewriting the easing functions](https://www.joshondesign.com/2013/03/01/improvedEasingEquations)
 
