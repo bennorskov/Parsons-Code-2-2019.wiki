@@ -28,7 +28,7 @@
 
 # Easing Function Resources
 * [Math Guide to Easing](http://blog.moagrius.com/actionscript/jsas-understanding-easing/)
-* [Easing Functions Cheat Sheet] (https://easings.net/en)
-* [Java Code Repo for Easing] (https://github.com/jesusgollonet/processing-penner-easing/tree/master/src)
-* [Above from this Site (Penner Equations)] (http://robertpenner.com/easing/)
+* [Easing Functions Cheat Sheet](https://easings.net/en)
+* [Java Code Repo for Easing](https://github.com/jesusgollonet/processing-penner-easing/tree/master/src)
+* [Above from this Site (Penner Equations)](http://robertpenner.com/easing/)
 
