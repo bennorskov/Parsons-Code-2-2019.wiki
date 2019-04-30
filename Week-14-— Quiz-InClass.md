@@ -4,3 +4,4 @@
 * [Audrey](https://github.com/audreyxu8/code2/tree/master/Week%2014/Week_14_Quiz)
 * [Nicole](https://github.com/nicolepolidore/Code-2/tree/master/ClassWork/HSBAngle)
 * [Justina](https://github.com/Justinayeung/Code_2/tree/master/Week14_Class)
+* [Cole](https://github.com/n1tz/Code2/tree/master/w14Q)
