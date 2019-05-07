@@ -12,4 +12,4 @@ You can start early if you'd like to.
 * Game Flows, States, etc...
 
 # Put a link to your repo below:
-*[Justina's](https://github.com/Justinayeung/Code_2/tree/master/Minesweeper)
+* [Justina's](https://github.com/Justinayeung/Code_2/tree/master/Minesweeper)
