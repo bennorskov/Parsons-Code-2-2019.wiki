@@ -19,3 +19,4 @@ You can start early if you'd like to.
 * [youjin's](https://github.com/songy696/Code2/tree/master/Week16/Minesweeper)
 * [Audrey's Shaders](https://github.com/audreyxu8/code2/tree/master/Shader)
 * [haneul's game](https://github.com/haneulbak/code2/tree/master/week16_minesweeperProject)
+* [nicole's project](https://github.com/nicolepolidore/Code-2/tree/master/Homework/Final)
